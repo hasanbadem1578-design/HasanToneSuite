@@ -1,0 +1,24 @@
+﻿# Visual Studio
+build/
+build-ninja/
+*.sln
+*.vcxproj*
+ipch/
+
+# JUCE artefacts
+*_artefacts/
+
+# Binary data
+binary_data/*.bin
+
+# IDE
+.vs/
+.idea/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

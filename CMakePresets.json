@@ -1,0 +1,35 @@
+﻿{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "vs2022-windows",
+      "displayName": "Visual Studio 2022",
+      "description": "Windows with Visual Studio 2022",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_CXX_STANDARD": "17"
+      }
+    },
+    {
+      "name": "ninja-multi",
+      "displayName": "Ninja Multi-Config",
+      "description": "Ninja generator with multi-config support",
+      "generator": "Ninja Multi-Config",
+      "binaryDir": "${sourceDir}/build-ninja"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "vs2022-release",
+      "configurePreset": "vs2022-windows",
+      "configuration": "Release"
+    },
+    {
+      "name": "vs2022-debug",
+      "configurePreset": "vs2022-windows",
+      "configuration": "Debug"
+    }
+  ]
+}
